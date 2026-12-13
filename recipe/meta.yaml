@@ -3,7 +3,7 @@
 
 package:
   name: r-cftime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 59fbae8b24681db3a130f10ab261c7e52949b50df0d4e031337df66e62b154a9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
